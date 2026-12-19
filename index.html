@@ -1,0 +1,2231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Wala - Premier Solar Rooftop Solutions | Jodhpur, Rajasthan</title>
+  <meta name="description" content="Solar Wala - Leading solar panel installation company in Jodhpur, Rajasthan. Residential & commercial rooftop solar, PM Surya Ghar Muft Bijli Yojana subsidies, JVVNL net metering.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary-blue: #084797;
+      --deep-blue: #063776;
+      --dark-blue: #042552;
+      --light-blue: #e8f1fd;
+      --sky-blue: #0284c7;
+      --solar-orange: #ff7800;
+      --solar-amber: #ffa800;
+      --solar-gold: #ffbe1a;
+      --text-dark: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --bg-light: #f8fafc;
+      --white: #ffffff;
+      --card-border: #e2e8f0;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-full: 9999px;
+      --shadow-sm: 0 2px 4px rgba(0,0,0,0.04);
+      --shadow-card: 0 10px 25px -4px rgba(8, 71, 151, 0.08), 0 4px 10px rgba(0,0,0,0.03);
+      --shadow-hover: 0 20px 35px -8px rgba(8, 71, 151, 0.16), 0 8px 16px rgba(0,0,0,0.05);
+      --shadow-glow: 0 10px 25px rgba(255, 120, 0, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-body);
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* TOP NOTIFICATION / CONTACT BAR */
+    .top-bar {
+      background: #042552;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      z-index: 30;
+    }
+
+    .top-bar-left, .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .top-bar-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.2s;
+    }
+
+    .top-bar-item:hover {
+      color: var(--solar-gold);
+    }
+
+    .subsidy-badge {
+      background: rgba(255, 120, 0, 0.2);
+      border: 1px solid rgba(255, 120, 0, 0.5);
+      color: #ffb703;
+      padding: 2px 10px;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.3px;
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      width: 100%;
+      min-height: 520px;
+      background-color: var(--primary-blue);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Background image container covering the full hero section */
+    .hero-bg-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-bg-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+      display: block;
+    }
+
+    /* Gradient overlay on left for text readability with decremented opacity */
+    .hero-overlay-fade {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        90deg,
+        rgba(8, 71, 151, 0.88) 0%,
+        rgba(8, 71, 151, 0.82) 36%,
+        rgba(8, 71, 151, 0.60) 55%,
+        rgba(8, 71, 151, 0.20) 78%,
+        rgba(8, 71, 151, 0.05) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* Orange decorative top-right swoosh */
+    .top-orange-swoosh {
+      position: absolute;
+      top: -20px;
+      right: -30px;
+      width: 230px;
+      height: 130px;
+      background: linear-gradient(135deg, #ff9400, #ff6200);
+      border-radius: 0 0 0 160px;
+      z-index: 5;
+      box-shadow: -4px 6px 20px rgba(255, 98, 0, 0.35);
+      pointer-events: none;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 64px;
+      width: 100%;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 66px;
+      height: 66px;
+      background: radial-gradient(circle, #ffb300 0%, #ff6f00 70%, #e65100 100%);
+      border-radius: 50%;
+      border: 3.5px solid var(--white);
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .logo-badge svg {
+      width: 52px;
+      height: 52px;
+    }
+
+    .brand-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      color: var(--white);
+      text-transform: uppercase;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .sprout-icon {
+      display: inline-block;
+      margin: 0 -2px;
+      vertical-align: middle;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      color: rgba(255, 255, 255, 0.92);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      transition: all 0.25s ease;
+      position: relative;
+      padding: 6px 2px;
+    }
+
+    .nav-menu a:hover {
+      color: #ffe082;
+    }
+
+    .nav-menu a.active {
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .nav-menu a.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--solar-amber);
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(255, 168, 0, 0.8);
+    }
+
+    .nav-cta-btn {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      color: var(--white);
+      padding: 9px 20px;
+      border-radius: var(--radius-full);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-cta-btn:hover {
+      background: var(--solar-orange);
+      border-color: var(--solar-orange);
+      color: var(--white);
+    }
+
+    /* HERO BODY */
+    .hero-body {
+      position: relative;
+      z-index: 10;
+      padding: 20px 64px 85px 64px;
+      max-width: 630px;
+    }
+
+    .hero-tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 700;
+      color: #fed7aa;
+      margin-bottom: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 56px;
+      font-weight: 900;
+      line-height: 1.14;
+      letter-spacing: -0.5px;
+      color: rgba(255, 255, 255, 0.94);
+      margin-bottom: 16px;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero-title .solar-highlight {
+      color: #ffa012;
+      display: block;
+      text-shadow: 0 3px 16px rgba(255, 160, 18, 0.45);
+    }
+
+    .hero-subtitle {
+      font-size: 20px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.45;
+      margin-bottom: 34px;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #ff7a00, #f25500);
+      color: var(--white);
+      font-size: 17px;
+      font-weight: 700;
+      padding: 16px 36px;
+      border-radius: var(--radius-full);
+      text-decoration: none;
+      box-shadow: 0 10px 24px -2px rgba(255, 107, 0, 0.55), 0 4px 10px rgba(0, 0, 0, 0.2);
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .hero-cta:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 16px 32px -2px rgba(255, 107, 0, 0.7);
+      background: linear-gradient(135deg, #ff8c1a, #ff6600);
+    }
+
+    .hero-cta svg {
+      transition: transform 0.25s ease;
+    }
+
+    .hero-cta:hover svg {
+      transform: translateX(5px);
+    }
+
+    .hero-secondary-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(6px);
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 700;
+      padding: 16px 26px;
+      border-radius: var(--radius-full);
+      text-decoration: none;
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+
+    .hero-secondary-btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+      border-color: var(--white);
+    }
+
+    /* CURVED BOTTOM WAVE */
+    .curve-transition {
+      position: relative;
+      width: 100%;
+      margin-top: -75px;
+      z-index: 15;
+      line-height: 0;
+      pointer-events: none;
+    }
+
+    .curve-transition svg {
+      display: block;
+      width: 100%;
+      height: 95px;
+      filter: drop-shadow(0 -3px 8px rgba(0, 0, 0, 0.06));
+    }
+
+    /* FLOATING SERVICE CARDS ROW */
+    .services-container {
+      position: relative;
+      z-index: 20;
+      background-color: var(--white);
+      padding: 0 64px 45px 64px;
+      width: 100%;
+    }
+
+    .cards-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1.5px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 30px 24px 26px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: transparent;
+      transition: background 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+      border-color: #cbd5e1;
+    }
+
+    .service-card:hover::before {
+      background: linear-gradient(90deg, #ff7800, #ffb300);
+    }
+
+    .card-icon {
+      width: 95px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover .card-icon {
+      transform: scale(1.08);
+    }
+
+    .card-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .card-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 23px;
+      font-weight: 800;
+      color: #084797;
+      letter-spacing: -0.2px;
+      margin-bottom: 6px;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: #64748b;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    /* STATS COUNTER STRIP */
+    .stats-strip {
+      background: linear-gradient(135deg, #063776 0%, #084797 100%);
+      color: var(--white);
+      padding: 48px 64px;
+      width: 100%;
+    }
+
+    .stats-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+
+    .stat-box h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 48px;
+      font-weight: 900;
+      color: var(--solar-gold);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-box p {
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      letter-spacing: 0.2px;
+    }
+
+    /* SECTION TITLES & LAYOUT */
+    .section-wrap {
+      padding: 85px 64px;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 55px auto;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      background: rgba(255, 120, 0, 0.12);
+      color: #e65100;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 6px 18px;
+      border-radius: var(--radius-full);
+      margin-bottom: 12px;
+      border: 1px solid rgba(255, 120, 0, 0.25);
+    }
+
+    .section-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--primary-blue);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-desc {
+      font-size: 17px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* SOLAR SAVINGS & SUBSIDY CALCULATOR */
+    .calculator-card {
+      background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
+      border: 2px solid #e2e8f0;
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .calc-slider-group {
+      margin-bottom: 28px;
+    }
+
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+
+    .slider-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .slider-value-badge {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--solar-orange);
+    }
+
+    input[type=range] {
+      width: 100%;
+      height: 8px;
+      border-radius: 5px;
+      background: #cbd5e1;
+      outline: none;
+      -webkit-appearance: none;
+    }
+
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--solar-orange);
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(255, 120, 0, 0.5);
+      border: 3px solid #ffffff;
+      transition: transform 0.15s;
+    }
+
+    input[type=range]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    .calc-result-box {
+      background: var(--primary-blue);
+      color: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      box-shadow: 0 15px 35px rgba(8, 71, 151, 0.25);
+    }
+
+    .calc-result-box h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #93c5fd;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding-bottom: 10px;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    .result-row.highlight {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--solar-gold);
+      border-top: 1px dashed rgba(255, 255, 255, 0.2);
+      padding-top: 14px;
+      margin-top: 14px;
+    }
+
+    .calc-book-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #ff7800, #f05a00);
+      color: var(--white);
+      padding: 14px;
+      border: none;
+      border-radius: var(--radius-full);
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 18px;
+      box-shadow: 0 8px 18px rgba(255, 120, 0, 0.4);
+      transition: all 0.2s;
+    }
+
+    .calc-book-btn:hover {
+      background: linear-gradient(135deg, #ff8c1a, #ff6600);
+      transform: translateY(-2px);
+    }
+
+    /* WHY CHOOSE US / FEATURES */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .feature-item {
+      background: var(--white);
+      border: 1.5px solid #e2e8f0;
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
+      transition: all 0.3s;
+    }
+
+    .feature-item:hover {
+      border-color: #3b82f6;
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-5px);
+    }
+
+    .feature-icon-wrapper {
+      width: 58px;
+      height: 58px;
+      background: var(--light-blue);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: var(--primary-blue);
+    }
+
+    .feature-item h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+
+    .feature-item p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* STEP BY STEP PROCESS */
+    .process-section {
+      background: #f8fafc;
+      padding: 85px 64px;
+      width: 100%;
+    }
+
+    .process-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 26px;
+      position: relative;
+    }
+
+    .step-box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 30px 22px;
+      border: 1.5px solid #e2e8f0;
+      position: relative;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-number {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--solar-orange), #f25500);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      margin: 0 auto 16px auto;
+      box-shadow: 0 4px 10px rgba(255, 120, 0, 0.4);
+    }
+
+    .step-box h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--primary-blue);
+      margin-bottom: 10px;
+    }
+
+    .step-box p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* PROJECTS GALLERY */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .project-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1.5px solid #e2e8f0;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s;
+    }
+
+    .project-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-5px);
+    }
+
+    .project-img-box {
+      height: 220px;
+      background: #0f172a;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+
+    .project-card:hover .project-img {
+      transform: scale(1.05);
+    }
+
+    .project-tag {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(8, 71, 151, 0.88);
+      backdrop-filter: blur(4px);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .project-info {
+      padding: 22px;
+    }
+
+    .project-info h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .project-meta {
+      font-size: 13px;
+      color: var(--solar-orange);
+      font-weight: 700;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-info p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1.5px solid #e2e8f0;
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stars {
+      color: #f59e0b;
+      margin-bottom: 14px;
+      font-size: 18px;
+    }
+
+    .testimonial-text {
+      font-size: 15px;
+      color: var(--text-body);
+      font-style: italic;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .client-profile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .client-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #084797;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .client-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .client-location {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* FAQ ACCORDION */
+    .faq-container {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border: 1.5px solid #e2e8f0;
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+      overflow: hidden;
+      background: var(--white);
+      transition: all 0.25s;
+    }
+
+    .faq-question {
+      padding: 20px 24px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--white);
+      user-select: none;
+    }
+
+    .faq-question:hover {
+      color: var(--primary-blue);
+    }
+
+    .faq-toggle-icon {
+      font-size: 22px;
+      color: var(--solar-orange);
+      transition: transform 0.3s;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease-out, padding 0.35s ease-out;
+      background: #f8fafc;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      padding: 0 24px;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 300px;
+      padding: 16px 24px 24px 24px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .faq-item.active .faq-toggle-icon {
+      transform: rotate(45deg);
+    }
+
+    /* CONTACT & LEAD GENERATION SECTION */
+    .contact-section {
+      background: linear-gradient(135deg, #052c61 0%, #084797 100%);
+      color: var(--white);
+      padding: 85px 64px;
+      width: 100%;
+    }
+
+    .contact-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .contact-info h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 38px;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .contact-detail-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.95);
+    }
+
+    .contact-icon-bubble {
+      width: 44px;
+      height: 44px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--solar-gold);
+    }
+
+    .contact-form-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      color: var(--text-dark);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+    }
+
+    .contact-form-card h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--primary-blue);
+      margin-bottom: 8px;
+    }
+
+    .contact-form-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.2s;
+    }
+
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--solar-orange);
+      box-shadow: 0 0 0 3px rgba(255, 120, 0, 0.15);
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #ff7800, #f05a00);
+      color: var(--white);
+      padding: 15px;
+      border: none;
+      border-radius: var(--radius-full);
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(255, 120, 0, 0.4);
+      transition: all 0.2s;
+    }
+
+    .form-submit-btn:hover {
+      background: linear-gradient(135deg, #ff8c1a, #ff6600);
+      transform: translateY(-2px);
+    }
+
+    /* FULL-WIDTH FOOTER */
+    .site-footer {
+      background: #041c3d;
+      color: rgba(255, 255, 255, 0.8);
+      padding: 60px 64px 30px 64px;
+      width: 100%;
+    }
+
+    .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 14px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .footer-col h5 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 18px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.75);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--solar-gold);
+    }
+
+    /* BOTTOM LOCATION BANNER BAR */
+    .bottom-bar {
+      width: 100%;
+      background: linear-gradient(90deg, #052c61 0%, #084797 50%, #052c61 100%);
+      color: var(--white);
+      padding: 17px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .pin-icon {
+      color: #ff9e15;
+      display: inline-flex;
+      align-items: center;
+      filter: drop-shadow(0 2px 4px rgba(255, 158, 21, 0.5));
+    }
+
+    .footer-copyright {
+      text-align: center;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.5);
+      padding: 24px 0 10px 0;
+    }
+
+    /* FLOATING WHATSAPP & BACK TO TOP BUTTONS */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      background: #25d366;
+      color: #ffffff;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+      z-index: 99;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .floating-whatsapp:hover {
+      transform: scale(1.1);
+      box-shadow: 0 14px 30px rgba(37, 211, 102, 0.65);
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 30, 68, 0.72);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      padding: 20px;
+    }
+
+    .modal-backdrop.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: var(--white);
+      border-radius: 24px;
+      width: 100%;
+      max-width: 480px;
+      padding: 36px 32px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+      position: relative;
+      transform: scale(0.92) translateY(20px);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-backdrop.active .modal-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: #f1f5f9;
+      border: none;
+      font-size: 22px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .modal-heading {
+      font-family: 'Outfit', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--primary-blue);
+      margin-bottom: 6px;
+    }
+
+    .modal-subtext {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+
+    /* RESPONSIVE BREAKPOINTS */
+    @media (max-width: 1024px) {
+      .top-bar {
+        padding: 8px 32px;
+      }
+      .navbar {
+        padding: 18px 32px;
+      }
+      .hero-body {
+        padding: 10px 32px 75px 32px;
+        max-width: 520px;
+      }
+      .hero-bg-container {
+        width: 100%;
+        opacity: 0.8;
+      }
+      .services-container {
+        padding: 0 32px 35px 32px;
+      }
+      .cards-row {
+        gap: 18px;
+      }
+      .calculator-card {
+        grid-template-columns: 1fr;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .features-grid, .projects-grid, .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .section-wrap {
+        padding: 60px 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-bar {
+        display: none;
+      }
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 20px;
+      }
+      .nav-menu {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .hero-body {
+        padding: 10px 20px 60px 20px;
+        max-width: 100%;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 38px;
+      }
+      .hero-cta-group {
+        justify-content: center;
+      }
+      .hero-bg-container {
+        width: 100%;
+        opacity: 0.35;
+      }
+      .hero-overlay-fade {
+        background: rgba(8, 71, 151, 0.88);
+      }
+      .cards-row {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+      }
+      .features-grid, .projects-grid, .testimonials-grid, .process-grid, .footer-grid, .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .section-wrap {
+        padding: 50px 20px;
+      }
+      .section-title {
+        font-size: 32px;
+      }
+      .contact-section, .process-section {
+        padding: 50px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <a href="tel:+919876543210" class="top-bar-item">
+        <span>📞</span> +91 98765 43210
+      </a>
+      <a href="mailto:info@solarwala.com" class="top-bar-item">
+        <span>✉️</span> info@solarwala.com
+      </a>
+      <span class="top-bar-item">
+        <span>📍</span> Paota Circle, Jodhpur, Rajasthan
+      </span>
+    </div>
+    <div class="top-bar-right">
+      <span class="subsidy-badge">⚡ PM Surya Ghar Subsidy: Up to ₹78,000</span>
+      <span class="top-bar-item">Mon - Sat: 9:00 AM - 7:00 PM</span>
+    </div>
+  </div>
+
+  <!-- HERO SECTION WITH BACKGROUND IMAGE & GRADIENT OPACITY OVERLAY -->
+  <header class="hero-section" id="home">
+    
+    <!-- Top-Right Orange Accent Swoosh -->
+    <div class="top-orange-swoosh"></div>
+
+    <!-- Background Photo Layer: Anchored properly on the right -->
+    <div class="hero-bg-container">
+      <img 
+        src="hero-solar-jodhpur.jpg" 
+        alt="Solar Rooftop Installation with Jodhpur Mehrangarh Fort Backdrop" 
+        class="hero-bg-image"
+        onerror="this.src='hero-crop.jpg'"
+      />
+    </div>
+
+    <!-- Blue Gradient Opacity Overlay on Left -->
+    <div class="hero-overlay-fade"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <!-- Brand Logo & Mascot -->
+      <a href="#" class="brand-group">
+        <div class="logo-badge" title="Solar Wala Mascot">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48" fill="#FF8F00"/>
+            <path d="M50 4L50 14M50 86L50 96M4 50L14 50M86 50L96 50M17 17L24 24M76 76L83 83M83 17L76 24M17 83L24 76" stroke="#FFA726" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M30 42C30 31 38 23 50 23C62 23 70 31 70 42C70 54 62 65 50 67C38 65 30 54 30 42Z" fill="#F4E8D1"/>
+            <ellipse cx="50" cy="20" rx="13" ry="10" fill="#1C1917"/>
+            <circle cx="50" cy="18" r="3.5" fill="#E65100"/>
+            <path d="M42 22C44 14 56 14 58 22" stroke="#44403C" stroke-width="2"/>
+            <path d="M31 35C30 25 38 22 50 22C62 22 70 25 69 35C66 32 60 30 50 30C40 30 34 32 31 35Z" fill="#1C1917"/>
+            <path d="M43 32H57M43 34.5H57M44 37H56" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="50" cy="34.5" r="1.5" fill="#DC2626"/>
+            <path d="M38 39Q43 38 45 41M55 41Q57 38 62 39" stroke="#1C1917" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <ellipse cx="42" cy="42" rx="2" ry="1.5" fill="#1C1917"/>
+            <ellipse cx="58" cy="42" rx="2" ry="1.5" fill="#1C1917"/>
+            <path d="M48 41V47L52 47" stroke="#9A6A42" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M35 48Q42 53 50 49Q58 53 65 48C67 56 63 76 50 78C37 76 33 56 35 48Z" fill="#1C1917"/>
+            <path d="M44 56Q50 68 50 74M56 56Q50 68 50 74M39 52Q45 64 48 70M61 52Q55 64 52 70" stroke="#44403C" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M38 48C43 49 48 52 50 50C52 52 57 49 62 48C65 52 57 55 50 52C43 55 35 52 38 48Z" fill="#292524"/>
+            <path d="M22 88C24 72 38 72 50 72C62 72 76 72 78 88L70 94H30L22 88Z" fill="#E65100"/>
+            <path d="M38 73L50 82L62 73" stroke="#FDBA74" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+
+        <h1 class="brand-title">
+          SOLAR W
+          <svg class="sprout-icon" width="28" height="34" viewBox="0 0 28 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 8L6 28H10.5L12.5 23H15.5L17.5 28H22L14 8ZM13.8 19L14 13L14.2 19H13.8Z" fill="white"/>
+            <path d="M14 7C14 7 11 3 8 4C5 5 5 9 8 9.5C11 10 13.5 8 14 7Z" fill="#4ADE80"/>
+            <path d="M14 7C14 7 17 3 20 4C23 5 23 9 20 9.5C17 10 14.5 8 14 7Z" fill="#22C55E"/>
+            <circle cx="14" cy="2" r="2" fill="#FACC15"/>
+          </svg>
+          LA
+        </h1>
+      </a>
+
+      <!-- Navigation links -->
+      <ul class="nav-menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#calculator">Savings Calc</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">Why Us</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#calculator" class="nav-cta-btn">
+        <span>⚡ Calculate Savings</span>
+      </a>
+    </nav>
+
+    <!-- HERO TEXT OVERLAY (Positioned on the left side) -->
+    <div class="hero-body">
+      <div class="hero-tagline">
+        <span>☀️ Jodhpur's #1 Rated Solar EPC Company</span>
+      </div>
+      <h2 class="hero-title">
+        Power Your Home
+        <span class="solar-highlight">with Solar Energy</span>
+      </h2>
+      <p class="hero-subtitle">
+        Smart Solar Solutions for a Brighter Future
+      </p>
+      <div class="hero-cta-group">
+        <button class="hero-cta" onclick="openQuoteModal()">
+          <span>Get a Free Quote</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+        <a href="#calculator" class="hero-secondary-btn">
+          <span>Calculate Subsidy</span>
+        </a>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- SMOOTH CURVE SEPARATOR WITH VIBRANT ORANGE ACCENT STRIPE -->
+  <div class="curve-transition">
+    <svg viewBox="0 0 1440 95" fill="none" preserveAspectRatio="none">
+      <path d="M0 48 C360 48 440 8 740 8 C1040 8 1160 40 1440 40 L1440 56 L0 56 Z" fill="#ff7800"/>
+      <path d="M0 54 C370 54 450 18 740 18 C1020 18 1170 50 1440 50 L1440 95 L0 95 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+
+  <!-- FLOATING FEATURE / SERVICE CARDS (Exact match to demo tablet) -->
+  <section class="services-container" id="services">
+    <div class="cards-row">
+      
+      <!-- CARD 1: Residential Solar -->
+      <div class="service-card" onclick="openQuoteModal('residential')">
+        <div class="card-icon">
+          <svg viewBox="0 0 80 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="64" cy="18" r="8" fill="#ffb703"/>
+            <g stroke="#ffa000" stroke-width="2.2" stroke-linecap="round">
+              <line x1="64" y1="4" x2="64" y2="7"/>
+              <line x1="64" y1="29" x2="64" y2="32"/>
+              <line x1="50" y1="18" x2="53" y2="18"/>
+              <line x1="75" y1="18" x2="78" y2="18"/>
+              <line x1="54" y1="8" x2="56" y2="10"/>
+              <line x1="72" y1="26" x2="74" y2="28"/>
+              <line x1="74" y1="8" x2="72" y2="10"/>
+              <line x1="56" y1="26" x2="54" y2="28"/>
+            </g>
+            <rect x="14" y="34" width="46" height="30" rx="3" fill="#ffffff" stroke="#084797" stroke-width="3"/>
+            <rect x="33" y="48" width="10" height="16" rx="2" fill="#084797"/>
+            <circle cx="36" cy="56" r="1.2" fill="#ffffff"/>
+            <path d="M6 34 L37 13 L68 34 Z" fill="#0284c7" stroke="#084797" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M21 24 L37 13 L53 24 M15 28 L37 13 L59 28" stroke="#e0f2fe" stroke-width="1.8"/>
+            <line x1="37" y1="13" x2="37" y2="34" stroke="#084797" stroke-width="2"/>
+            <line x1="26" y1="20" x2="22" y2="34" stroke="#e0f2fe" stroke-width="1.5"/>
+            <line x1="48" y1="20" x2="52" y2="34" stroke="#e0f2fe" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3 class="card-title">Residential Solar</h3>
+        <p class="card-desc">Zero electric bills for homes & villas with PM Surya Ghar scheme subsidy.</p>
+      </div>
+
+      <!-- CARD 2: Commercial Solar -->
+      <div class="service-card" onclick="openQuoteModal('commercial')">
+        <div class="card-icon">
+          <svg viewBox="0 0 80 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="52" r="7" fill="#22c55e"/>
+            <rect x="12" y="55" width="4" height="9" fill="#854d0e"/>
+            <circle cx="68" cy="52" r="7" fill="#22c55e"/>
+            <rect x="66" y="55" width="4" height="9" fill="#854d0e"/>
+            <rect x="22" y="24" width="38" height="40" rx="3" fill="#ffffff" stroke="#084797" stroke-width="3"/>
+            <g fill="#38bdf8">
+              <rect x="27" y="30" width="6" height="6" rx="1"/>
+              <rect x="38" y="30" width="6" height="6" rx="1"/>
+              <rect x="49" y="30" width="6" height="6" rx="1"/>
+              <rect x="27" y="40" width="6" height="6" rx="1"/>
+              <rect x="38" y="40" width="6" height="6" rx="1"/>
+              <rect x="49" y="40" width="6" height="6" rx="1"/>
+            </g>
+            <rect x="36" y="52" width="10" height="12" fill="#084797" rx="1"/>
+            <polygon points="18,24 28,15 54,15 64,24" fill="#0284c7" stroke="#084797" stroke-width="2.5"/>
+            <line x1="28" y1="15" x2="36" y2="24" stroke="#ffffff" stroke-width="1.5"/>
+            <line x1="41" y1="15" x2="44" y2="24" stroke="#ffffff" stroke-width="1.5"/>
+            <line x1="54" y1="15" x2="52" y2="24" stroke="#ffffff" stroke-width="1.5"/>
+            <line x1="22" y1="20" x2="60" y2="20" stroke="#93c5fd" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <h3 class="card-title">Commercial Solar</h3>
+        <p class="card-desc">Slash operating costs for factories, malls, schools, hotels & hospitals.</p>
+      </div>
+
+      <!-- CARD 3: Solar Installation -->
+      <div class="service-card" onclick="openQuoteModal('installation')">
+        <div class="card-icon">
+          <svg viewBox="0 0 80 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="rotate(-35 38 34)">
+              <rect x="35" y="10" width="7" height="48" rx="3" fill="#0284c7" stroke="#075985" stroke-width="1.5"/>
+              <path d="M33 13 C30 8 47 8 44 13 L41 18 L36 18 Z" fill="#0284c7" stroke="#075985" stroke-width="1.5"/>
+              <circle cx="38.5" cy="52" r="2.5" fill="#ffffff"/>
+            </g>
+            <g transform="rotate(35 42 34)">
+              <rect x="39" y="8" width="5" height="34" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+              <rect x="36" y="36" width="11" height="24" rx="4" fill="#ff7800" stroke="#c2410c" stroke-width="1.5"/>
+              <line x1="41.5" y1="8" x2="41.5" y2="5" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <polygon points="26,48 40,36 62,40 48,56" fill="#0369a1" stroke="#ffffff" stroke-width="2"/>
+            <line x1="33" y1="42" x2="55" y2="48" stroke="#bae6fd" stroke-width="1.5"/>
+            <line x1="44" y1="37" x2="38" y2="53" stroke="#bae6fd" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3 class="card-title">Solar Installation</h3>
+        <p class="card-desc">Certified on-grid, off-grid and hybrid turnkey setups with JVVNL net metering.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS COUNTER STRIP -->
+  <section class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-box">
+        <h3>500+</h3>
+        <p>Homes & Businesses Powered</p>
+      </div>
+      <div class="stat-box">
+        <h3>12 MW+</h3>
+        <p>Clean Solar Energy Installed</p>
+      </div>
+      <div class="stat-box">
+        <h3>₹4.5 Cr+</h3>
+        <p>Electricity Bills Saved</p>
+      </div>
+      <div class="stat-box">
+        <h3>25 Years</h3>
+        <p>Panel Performance Warranty</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE SOLAR CALCULATOR -->
+  <section class="section-wrap" id="calculator">
+    <div class="section-header">
+      <span class="badge-pill">Savings Estimator</span>
+      <h2 class="section-title">Calculate Your Solar Savings & Govt Subsidy</h2>
+      <p class="section-desc">Estimate your recommended system size, guaranteed government subsidy under PM Surya Ghar Yojana, and 25-year lifetime savings.</p>
+    </div>
+
+    <div class="calculator-card">
+      <div class="calc-inputs">
+        <div class="calc-slider-group">
+          <div class="slider-header">
+            <span class="slider-title">Your Monthly Electricity Bill:</span>
+            <span class="slider-value-badge" id="billDisplay">₹3,500</span>
+          </div>
+          <input type="range" id="billRange" min="1000" max="25000" step="500" value="3500" oninput="updateSolarCalc()">
+        </div>
+
+        <div class="calc-slider-group">
+          <div class="slider-header">
+            <span class="slider-title">Available Shadow-Free Rooftop Area:</span>
+            <span class="slider-value-badge" id="areaDisplay">350 sq.ft</span>
+          </div>
+          <input type="range" id="areaRange" min="100" max="3000" step="50" value="350" oninput="updateSolarCalc()">
+        </div>
+
+        <p style="font-size: 13px; color: #64748b;">
+          💡 <em>Calculations based on Rajasthan JVVNL domestic tariff slabs and Central Government PM Surya Ghar Muft Bijli Yojana guidelines.</em>
+        </p>
+      </div>
+
+      <div class="calc-result-box">
+        <h4>⚡ Your Customized Solar Proposal</h4>
+        <div class="result-row">
+          <span>Recommended System:</span>
+          <strong id="systemSize">3 kW On-Grid</strong>
+        </div>
+        <div class="result-row">
+          <span>Govt Subsidy:</span>
+          <strong style="color: #4ade80;" id="subsidyAmt">₹78,000</strong>
+        </div>
+        <div class="result-row">
+          <span>Estimated Annual Savings:</span>
+          <strong id="annualSavings">₹42,000 / yr</strong>
+        </div>
+        <div class="result-row">
+          <span>CO2 Reduction:</span>
+          <strong id="co2Savings">3.6 Tonnes / yr</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>25-Year Lifetime Savings:</span>
+          <span id="lifetimeSavings">₹10.5 Lakhs</span>
+        </div>
+        <button class="calc-book-btn" onclick="openQuoteModal()">Book Free Jodhpur Site Survey &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US / FEATURES -->
+  <section class="section-wrap" style="background: #ffffff; padding-top: 20px;" id="about">
+    <div class="section-header">
+      <span class="badge-pill">The Solar Wala Advantage</span>
+      <h2 class="section-title">Why Jodhpur Trusts Solar Wala</h2>
+      <p class="section-desc">We deliver high-yield solar energy plants with Tier-1 components engineered specifically for Rajasthan's desert climate.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+        </div>
+        <h3>100% Subsidy Assistance</h3>
+        <p>From initial PM Surya Ghar portal registration to bank subsidy credit, our paperwork team handles everything seamlessly.</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </div>
+        <h3>Tier-1 Mono PERC & Bi-Facial</h3>
+        <p>High-efficiency Bloomberg Tier-1 certified panels producing up to 30% more electricity even during hot Rajasthan summers.</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <h3>25-Year Performance Warranty</h3>
+        <p>Industry-leading 25-year linear power guarantee with heavy-duty galvanized cyclone-resistant structure mounting.</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </div>
+        <h3>48-Hour Fast Installation</h3>
+        <p>In-house trained technicians install and test your solar setup within 48 hours without any damage to your rooftop.</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+        </div>
+        <h3>Real-Time IoT Mobile App</h3>
+        <p>Track your daily solar generation, grid export, and electricity savings live on your smartphone 24/7.</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon-wrapper">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+        <h3>JVVNL Net Metering Liaison</h3>
+        <p>End-to-end liaison with Jodhpur Discom for speedy bidirectional net meter installation and inspection approval.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP PROCESS -->
+  <section class="process-section">
+    <div class="section-header">
+      <span class="badge-pill">Easy 4-Step Process</span>
+      <h2 class="section-title">How Rooftop Solar Works with Us</h2>
+      <p class="section-desc">From your first phone call to flipping the switch, we make going solar effortless.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="step-box">
+        <div class="step-number">1</div>
+        <h4>Free Site Survey</h4>
+        <p>Our solar engineers visit your home in Jodhpur to analyze roof shadow, direction, and energy consumption.</p>
+      </div>
+
+      <div class="step-box">
+        <div class="step-number">2</div>
+        <h4>Subsidy Filing</h4>
+        <p>We submit your PM Surya Ghar application and obtain JVVNL technical feasibility approval.</p>
+      </div>
+
+      <div class="step-box">
+        <div class="step-number">3</div>
+        <h4>Turnkey Setup</h4>
+        <p>Precision mounting of Tier-1 solar panels, smart inverter, earthing rods, and lightning arrester.</p>
+      </div>
+
+      <div class="step-box">
+        <div class="step-number">4</div>
+        <h4>Net Meter & Savings</h4>
+        <p>DISCOM inspects and connects your bi-directional meter. Watch your electricity bill drop to zero!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS IN JODHPUR -->
+  <section class="section-wrap" id="projects">
+    <div class="section-header">
+      <span class="badge-pill">Recent Installations</span>
+      <h2 class="section-title">Proven Projects Across Jodhpur</h2>
+      <p class="section-desc">Take a look at some of our landmark residential, commercial, and industrial solar installations in Rajasthan.</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-img-box">
+          <img src="hero-solar-jodhpur.jpg" alt="Shastri Nagar Residence Solar" class="project-img" onerror="this.src='hero-crop.jpg'">
+          <span class="project-tag">5 kW On-Grid</span>
+        </div>
+        <div class="project-info">
+          <h4>Shastri Nagar Luxury Villa</h4>
+          <div class="project-meta">📍 Shastri Nagar, Jodhpur</div>
+          <p>Reduced ₹7,800 monthly bill to negative balance. Full PM Surya Ghar subsidy of ₹78,000 credited.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img-box">
+          <img src="hero-crop.jpg" alt="Commercial Solar Installation" class="project-img">
+          <span class="project-tag">50 kW Commercial</span>
+        </div>
+        <div class="project-info">
+          <h4>Basni Industrial Complex</h4>
+          <div class="project-meta">📍 Basni Phase II, Jodhpur</div>
+          <p>Saves ₹65,000 per month on industrial power bills with 3-year full capital investment payback.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img-box">
+          <img src="hero-solar-jodhpur.jpg" alt="Rooftop Solar Plant" class="project-img" onerror="this.src='hero-crop.jpg'">
+          <span class="project-tag">10 kW Hybrid</span>
+        </div>
+        <div class="project-info">
+          <h4>Pal Road Heritage Resort</h4>
+          <div class="project-meta">📍 Pal Road, Jodhpur</div>
+          <p>Hybrid solar storage system with lithium battery bank ensuring 100% uninterrupted power.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS -->
+  <section class="section-wrap" style="background: #f8fafc; max-width: 100%; padding-left: 64px; padding-right: 64px;">
+    <div style="max-width: 1240px; margin: 0 auto;">
+      <div class="section-header">
+        <span class="badge-pill">Testimonials</span>
+        <h2 class="section-title">What Our Customers in Jodhpur Say</h2>
+        <p class="section-desc">Real stories from local families and business owners who switched to solar with Solar Wala.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Solar Wala installed a 5kW system on my roof in Ratanada. My summer bill used to be ₹9,500 due to multiple ACs. Last month it was only ₹210! The team took care of all the JVVNL net metering paperwork."</p>
+          <div class="client-profile">
+            <div class="client-avatar">RK</div>
+            <div>
+              <div class="client-name">Rajendra K. Sharma</div>
+              <div class="client-location">Ratanada, Jodhpur</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Very professional engineers. They used heavy galvanized structures because Jodhpur gets strong winds. The mobile app shows live generation every minute. Highly recommended for commercial buildings!"</p>
+          <div class="client-profile">
+            <div class="client-avatar">VS</div>
+            <div>
+              <div class="client-name">Vikram Singh Rathore</div>
+              <div class="client-location">Basni Industrial Area, Jodhpur</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Got the full ₹78,000 subsidy directly in my bank account in 22 days. Solar Wala is honest, transparent, and prompt with service. Best decision for my home in Sardarpura."</p>
+          <div class="client-profile">
+            <div class="client-avatar">AG</div>
+            <div>
+              <div class="client-name">Anil Gehlot</div>
+              <div class="client-location">Sardarpura, Jodhpur</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREQUENTLY ASKED QUESTIONS -->
+  <section class="section-wrap" id="faq">
+    <div class="section-header">
+      <span class="badge-pill">Got Questions?</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-desc">Everything you need to know about rooftop solar, government subsidies, and net metering in Rajasthan.</p>
+    </div>
+
+    <div class="faq-container">
+      <div class="faq-item active">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>How much subsidy do I get under PM Surya Ghar Muft Bijli Yojana?</span>
+          <span class="faq-toggle-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          Under the PM Surya Ghar scheme, residential consumers receive ₹30,000 for 1 kW, ₹60,000 for 2 kW, and a maximum of ₹78,000 for 3 kW and above. Solar Wala assists you with the entire portal registration and documentation so the subsidy directly credits to your bank account.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>How much rooftop area is needed for a 3 kW solar plant?</span>
+          <span class="faq-toggle-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          A standard 3 kW on-grid solar power plant requires approximately 250 to 300 square feet of shadow-free rooftop space. We also offer elevated structures if you wish to use the roof space underneath for sitting or storage.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>How does net metering work with Jodhpur Discom (JVVNL)?</span>
+          <span class="faq-toggle-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          A bi-directional net meter replaces your traditional meter. It records the units consumed from the grid and the excess units generated by your solar plant exported to the grid. At the end of the billing cycle, you only pay for the net units consumed (Units Imported minus Units Exported).
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>What is the payback period for a rooftop solar system?</span>
+          <span class="faq-toggle-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          With high solar radiation in Jodhpur and current government subsidies, most residential solar systems recover their entire cost within 3 to 4 years. For the remaining 21+ years of the warranty, the electricity generated is completely free.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & LEAD GENERATION SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="badge-pill" style="background: rgba(255,120,0,0.25); color: #fed7aa; border-color: rgba(255,120,0,0.4);">Get In Touch</span>
+        <h3>Ready to Switch to Solar & Cut Your Electricity Bills?</h3>
+        <p>Book a free on-site engineering assessment in Jodhpur. Our solar specialists will visit your property, design your custom plant, and calculate your exact savings.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-icon-bubble">📍</div>
+            <div>
+              <strong>Head Office:</strong>
+              <div>Plot 14, Near Paota Circle, Mandore Road, Jodhpur, Rajasthan - 342001</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon-bubble">📞</div>
+            <div>
+              <strong>Direct Calling / WhatsApp:</strong>
+              <div>+91 98765 43210 / +91 98765 43211</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon-bubble">✉️</div>
+            <div>
+              <strong>Email:</strong>
+              <div>support@solarwala.com / info@solarwala.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h4>Schedule a Free Rooftop Survey</h4>
+        <p>Fill out the form below and an engineer will call you within 2 business hours.</p>
+        
+        <form onsubmit="handleContactForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" placeholder="Ramesh Sharma" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" placeholder="+91 98765 43210" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Property Type</label>
+              <select>
+                <option value="residential">Residential Home / Villa</option>
+                <option value="commercial">Commercial Building</option>
+                <option value="factory">Industrial / Factory</option>
+                <option value="agricultural">Agricultural Solar Pump</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Monthly Bill</label>
+              <input type="text" placeholder="e.g. ₹4,000 / month">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Location / Area in Jodhpur</label>
+            <input type="text" placeholder="e.g. Shastri Nagar, Pal Road, Basni...">
+          </div>
+
+          <button type="submit" class="form-submit-btn">Request Free Solar Quote &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL-WIDTH FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand-group" style="margin-bottom: 12px;">
+          <div class="logo-badge" style="width: 50px; height: 50px;">
+            <svg viewBox="0 0 100 100" fill="none" style="width: 40px; height: 40px;">
+              <circle cx="50" cy="50" r="48" fill="#FF8F00"/>
+              <circle cx="50" cy="42" r="18" fill="#F4E8D1"/>
+              <ellipse cx="50" cy="20" rx="12" ry="9" fill="#1C1917"/>
+              <path d="M35 48Q50 53 65 48C67 56 63 76 50 78C37 76 33 56 35 48Z" fill="#1C1917"/>
+              <path d="M22 88C24 72 38 72 50 72C62 72 76 72 78 88L70 94H30L22 88Z" fill="#E65100"/>
+            </svg>
+          </div>
+          <span class="brand-title" style="font-size: 26px;">SOLAR WALA</span>
+        </a>
+        <p>Solar Wala is Western Rajasthan's premier solar energy EPC provider. Helping households and enterprises achieve energy independence with Tier-1 solar engineering.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#calculator">Solar Calculator</a></li>
+          <li><a href="#about">Why Choose Us</a></li>
+          <li><a href="#projects">Installed Projects</a></li>
+          <li><a href="#faq">Subsidy FAQ</a></li>
+          <li><a href="#contact">Contact Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Solar Solutions</h5>
+        <ul class="footer-links">
+          <li><a href="#services">Residential Solar Rooftops</a></li>
+          <li><a href="#services">Commercial & Factory Solar</a></li>
+          <li><a href="#services">PM Surya Ghar Subsidy</a></li>
+          <li><a href="#services">Hybrid Battery Storage</a></li>
+          <li><a href="#services">JVVNL Net Metering Liaison</a></li>
+          <li><a href="#services">Annual Solar Maintenance (AMC)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Jodhpur Service Areas</h5>
+        <ul class="footer-links">
+          <li><a href="#contact">Shastri Nagar & Sardarpura</a></li>
+          <li><a href="#contact">Ratanada & Circuit House</a></li>
+          <li><a href="#contact">Pal Road & Chopasni</a></li>
+          <li><a href="#contact">Basni & Boranada Industrial</a></li>
+          <li><a href="#contact">Mandore & Paota Circle</a></li>
+          <li><a href="#contact">Across Western Rajasthan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      &copy; 2026 Solar Wala Technologies Pvt. Ltd. All Rights Reserved. Engineered with pride in Jodhpur, Rajasthan.
+    </div>
+  </footer>
+
+  <!-- BOTTOM LOCATION BANNER (Exact match to demo) -->
+  <div class="bottom-bar">
+    <span class="pin-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"/>
+      </svg>
+    </span>
+    <span>Jodhpur, Rajasthan</span>
+  </div>
+
+  <!-- FLOATING WHATSAPP CHAT -->
+  <a href="https://wa.me/919876543210?text=Hello%20Solar%20Wala,%20I%20am%20interested%20in%20a%20solar%20rooftop%20for%20my%20property%20in%20Jodhpur." target="_blank" class="floating-whatsapp" title="Chat on WhatsApp">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- MODAL: GET A FREE QUOTE -->
+  <div class="modal-backdrop" id="quoteModal" onclick="closeModalOutside(event)">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="closeQuoteModal()">&times;</button>
+      <h3 class="modal-heading">Get a Free Solar Quote</h3>
+      <p class="modal-subtext">Fill in your details and our Jodhpur engineering team will reach out with your subsidy & solar feasibility report.</p>
+      <form onsubmit="submitQuote(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="e.g. Ramesh Sharma" required>
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp Number</label>
+          <input type="tel" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="form-group">
+          <label>Solar Category</label>
+          <select id="modalCategory">
+            <option value="residential">Residential Solar (Home / Villa)</option>
+            <option value="commercial">Commercial Solar (Shop / Factory / School)</option>
+            <option value="installation">Turnkey Installation & Maintenance</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Approximate Monthly Electricity Bill</label>
+          <input type="text" placeholder="e.g. ₹3,500 / month">
+        </div>
+        <button type="submit" class="form-submit-btn">Request Free Solar Assessment &rarr;</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Solar Savings Calculator Logic
+    function updateSolarCalc() {
+      const bill = parseInt(document.getElementById('billRange').value);
+      const area = parseInt(document.getElementById('areaRange').value);
+
+      document.getElementById('billDisplay').innerText = '₹' + bill.toLocaleString('en-IN');
+      document.getElementById('areaDisplay').innerText = area + ' sq.ft';
+
+      // Estimate kW capacity needed (approx 1 kW per ₹1,200 bill)
+      let kw = Math.round((bill / 1200) * 10) / 10;
+      if (kw < 1) kw = 1;
+
+      // Area constraint: approx 90 sq ft per kW
+      let maxKwByArea = Math.floor(area / 85);
+      if (maxKwByArea < 1) maxKwByArea = 1;
+      let finalKw = Math.min(kw, maxKwByArea);
+      if (finalKw > 25) finalKw = 25;
+
+      // PM Surya Ghar Subsidy formula (in Rajasthan / India)
+      let subsidy = 0;
+      if (finalKw >= 1 && finalKw < 2) {
+        subsidy = 30000;
+      } else if (finalKw >= 2 && finalKw < 3) {
+        subsidy = 60000;
+      } else if (finalKw >= 3) {
+        subsidy = 78000;
+      }
+
+      // Annual Savings (approx ₹14,000 per kW per year)
+      let annual = Math.round(finalKw * 14400);
+      let lifetimeLakhs = Math.round((annual * 25) / 100000 * 10) / 10;
+      let co2 = Math.round(finalKw * 1.2 * 10) / 10;
+
+      document.getElementById('systemSize').innerText = finalKw + ' kW On-Grid';
+      document.getElementById('subsidyAmt').innerText = '₹' + subsidy.toLocaleString('en-IN');
+      document.getElementById('annualSavings').innerText = '₹' + annual.toLocaleString('en-IN') + ' / yr';
+      document.getElementById('co2Savings').innerText = co2 + ' Tonnes / yr';
+      document.getElementById('lifetimeSavings').innerText = '₹' + lifetimeLakhs + ' Lakhs';
+    }
+
+    // Modal Handlers
+    function openQuoteModal(service) {
+      if (service) {
+        document.getElementById('modalCategory').value = service;
+      }
+      document.getElementById('quoteModal').classList.add('active');
+    }
+
+    function closeQuoteModal() {
+      document.getElementById('quoteModal').classList.remove('active');
+    }
+
+    function closeModalOutside(e) {
+      if (e.target.id === 'quoteModal') {
+        closeQuoteModal();
+      }
+    }
+
+    function submitQuote(e) {
+      e.preventDefault();
+      alert('Dhanyawad! Your solar assessment request has been received. Our Jodhpur engineering team will contact you shortly.');
+      closeQuoteModal();
+    }
+
+    function handleContactForm(e) {
+      e.preventDefault();
+      alert('Thank you! Your rooftop survey request has been received. Our team will contact you within 2 hours.');
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(element) {
+      const item = element.parentElement;
+      const wasActive = item.classList.contains('active');
+      document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+      if (!wasActive) {
+        item.classList.add('active');
+      }
+    }
+
+    // Initialize Calculator on load
+    window.addEventListener('DOMContentLoaded', updateSolarCalc);
+  </script>
+
+</body>
+</html>
